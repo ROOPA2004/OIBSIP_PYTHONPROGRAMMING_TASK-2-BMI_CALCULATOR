@@ -1,0 +1,9 @@
+OIBSIP_PythonProgramming_Task2
+│
+├── bmi_calculator.py
+├── README.md
+├── requirements.txt
+└── screenshots & video link
+    ├── interface.png
+    └── result.png
+    └── video link
